@@ -2419,7 +2419,7 @@
         "id": "l_orbital_fabrication_bot",
         "resourceName": "/pa/units/orbital/l_orbital_fabrication_bot/l_orbital_fabrication_bot.json",
         "displayName": "Fabrication Starship",
-        "description": "Advanced Builder - Builds orbital structures. Builds all titans.",
+        "description": "Advanced Builder - Builds orbital structures and mobile titans.",
         "image": "assets/pa/units/orbital/l_orbital_fabrication_bot/l_orbital_fabrication_bot_icon_buildbar.png",
         "tier": 1,
         "unitTypes": [
@@ -12670,7 +12670,7 @@
         "id": "l_artillery_long",
         "resourceName": "/pa/units/land/l_artillery_long/l_artillery_long.json",
         "displayName": "Gustav",
-        "description": "Advanced Artillery - Very accurate. High splash damage. Attacks land, sea and seabed targets.",
+        "description": "Advanced Artillery - Very accurate. High splash damage. Attacks land, sea, seabed and underwater targets.",
         "image": "assets/pa/units/land/l_artillery_long/l_artillery_long_icon_buildbar.png",
         "tier": 2,
         "unitTypes": [
@@ -13992,7 +13992,7 @@
         "id": "l_gunship",
         "resourceName": "/pa/units/air/l_gunship/l_gunship.json",
         "displayName": "Lockheed",
-        "description": "Gunship - Heavily armored. Attacks land, sea and seabed targets.",
+        "description": "Gunship - Heavily armored. Attacks land and sea targets.",
         "image": "assets/pa/units/air/l_gunship/l_gunship_icon_buildbar.png",
         "tier": 2,
         "unitTypes": [
