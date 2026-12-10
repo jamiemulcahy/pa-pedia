@@ -1460,6 +1460,7 @@
         "Mobile",
         "Offense",
         "Basic",
+        "Artillery",
         "FactoryBuild"
       ],
       "source": "pa",
@@ -1486,6 +1487,7 @@
           "Mobile",
           "Offense",
           "Basic",
+          "Artillery",
           "FactoryBuild"
         ],
         "accessible": true,
@@ -6402,6 +6404,7 @@
         "Mobile",
         "Land",
         "Basic",
+        "Artillery",
         "FactoryBuild"
       ],
       "source": "pa",
@@ -6429,6 +6432,7 @@
           "Mobile",
           "Land",
           "Basic",
+          "Artillery",
           "FactoryBuild"
         ],
         "accessible": true,
@@ -9536,7 +9540,8 @@
         "Land",
         "Defense",
         "FabAdvBuild",
-        "CombatFabAdvBuild"
+        "CombatFabAdvBuild",
+        "Shield"
       ],
       "source": "pa",
       "files": [
@@ -9563,7 +9568,8 @@
           "Land",
           "Defense",
           "FabAdvBuild",
-          "CombatFabAdvBuild"
+          "CombatFabAdvBuild",
+          "Shield"
         ],
         "accessible": true,
         "specs": {
@@ -10414,6 +10420,7 @@
         "Land",
         "Important",
         "Advanced",
+        "Artillery",
         "Amphibious"
       ],
       "source": "pa",
@@ -10444,6 +10451,7 @@
           "Land",
           "Important",
           "Advanced",
+          "Artillery",
           "Amphibious"
         ],
         "accessible": true,
@@ -12913,6 +12921,7 @@
         "Offense",
         "Land",
         "Advanced",
+        "OrbitalDefense",
         "FactoryBuild"
       ],
       "source": "pa",
@@ -12940,6 +12949,7 @@
           "Offense",
           "Land",
           "Advanced",
+          "OrbitalDefense",
           "FactoryBuild"
         ],
         "accessible": true,
@@ -13352,6 +13362,7 @@
         "Land",
         "Advanced",
         "FactoryBuild",
+        "AirDefense",
         "CannonBuildable"
       ],
       "source": "pa",
@@ -13380,6 +13391,7 @@
           "Land",
           "Advanced",
           "FactoryBuild",
+          "AirDefense",
           "CannonBuildable"
         ],
         "accessible": true,
@@ -13535,6 +13547,7 @@
         "FactoryBuild",
         "CannonBuildable",
         "Offense",
+        "Artillery",
         "Custom6"
       ],
       "source": "pa",
@@ -13563,6 +13576,7 @@
           "FactoryBuild",
           "CannonBuildable",
           "Offense",
+          "Artillery",
           "Custom6"
         ],
         "accessible": true,
