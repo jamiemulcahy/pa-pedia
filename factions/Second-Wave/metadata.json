@@ -1,11 +1,11 @@
 {
   "identifier": "second-wave",
   "displayName": "Second Wave",
-  "version": "0.16.1",
+  "version": "0.16.2",
   "author": "Anonemous2, billthebluebot, Taiga, Quitch, Quildtide, Ferretmaster, Tatarstan, DrWondertainment",
   "description": "Expansion mod adding new units to MLA, Legion, and Bugs factions",
-  "dateCreated": "2026-09-10",
-  "build": "124644",
+  "dateCreated": "2026-12-15",
+  "build": "124731",
   "type": "mod",
   "mods": [
     "github.com/Anonemous2/pa.mla.unit.addon/tree/master",
