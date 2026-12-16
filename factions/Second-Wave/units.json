@@ -20,7 +20,7 @@
         },
         {
           "path": "pa/units/l_addon/anti_ground_satellite/almaz_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -419,7 +419,7 @@
         },
         {
           "path": "pa/units/addon/fab_tower/fab_tower_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -602,7 +602,7 @@
         },
         {
           "path": "pa/units/b_addon/fab_tower/fab_tower_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -698,7 +698,7 @@
         },
         {
           "path": "pa/units/l_addon/fab_turret/fab_turret_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -963,7 +963,7 @@
         },
         {
           "path": "pa/units/l_addon/anti_orbital_armor/lynx_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -1290,7 +1290,7 @@
         },
         {
           "path": "pa/units/l_addon/mass_generator/mass_generator_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -1433,7 +1433,7 @@
         },
         {
           "path": "pa/units/addon/metal_generator/metal_generator_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -1663,7 +1663,7 @@
         },
         {
           "path": "pa/units/b_addon/metal_generator/metal_generator_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -1808,7 +1808,7 @@
         },
         {
           "path": "pa/units/l_addon/basic_missile_defence/basic_missile_defence_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -2122,7 +2122,7 @@
         },
         {
           "path": "pa/units/addon/basic_missile_defence/basic_missile_defence_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -2367,7 +2367,7 @@
         },
         {
           "path": "pa/units/b_addon/basic_missile_defence/basic_missile_defence_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -2817,7 +2817,7 @@
         },
         {
           "path": "pa/units/addon/adv_fab_tower/adv_fab_tower_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -2913,7 +2913,7 @@
         },
         {
           "path": "pa/units/b_addon/adv_fab_tower/adv_fab_tower_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -3004,7 +3004,7 @@
         },
         {
           "path": "pa/units/l_addon/adv_fab_turret/adv_fab_turret_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -3095,7 +3095,7 @@
         },
         {
           "path": "pa/units/l_addon/adv_mass_generator/adv_mass_generator_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -3233,7 +3233,7 @@
         },
         {
           "path": "pa/units/addon/adv_metal_generator/adv_metal_generator_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -3376,7 +3376,7 @@
         },
         {
           "path": "pa/units/b_addon/adv_metal_generator/adv_metal_generator_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -3881,7 +3881,7 @@
         },
         {
           "path": "pa/units/l_addon/l_adv_storage/l_adv_storage_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -3956,7 +3956,7 @@
         },
         {
           "path": "pa/units/l_addon/orbital_anti_nuke/orbital_anti_nuke_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -4118,7 +4118,7 @@
         },
         {
           "path": "pa/units/addon/orbital_anti_nuke/orbital_anti_nuke_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -4271,7 +4271,7 @@
         },
         {
           "path": "pa/units/l_addon/l_orbital_power/l_orbital_power_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -4425,7 +4425,7 @@
         },
         {
           "path": "pa/units/addon/system_radar/system_radar_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -4510,7 +4510,7 @@
         },
         {
           "path": "pa/units/l_addon/system_radar/system_radar_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -4590,7 +4590,7 @@
         },
         {
           "path": "pa/units/b_addon/system_radar/system_radar_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -5007,7 +5007,7 @@
         },
         {
           "path": "pa/units/l_addon/l_orbital_jammer/l_orbital_jammer_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -5090,7 +5090,7 @@
         },
         {
           "path": "pa/units/addon/shield_gen/shield_gen_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
@@ -5296,7 +5296,7 @@
         },
         {
           "path": "pa/units/l_addon/l_jammer_station/l_jammer_station_icon_buildbar.png",
-          "source": "pa.mla.unit.addon"
+          "source": "pa.mla.unit.addon.companion"
         }
       ],
       "unit": {
