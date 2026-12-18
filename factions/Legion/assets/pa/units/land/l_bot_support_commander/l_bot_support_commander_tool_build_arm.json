@@ -13,7 +13,10 @@
   "pitch_rate": 90,
   "reclaim_layers": [
     "WL_AnyHorizontalGroundOrWaterSurface",
-    "WL_Air"
+    "WL_Air",
+    "WL_Seafloor",
+    "WL_LandVertical",
+    "WL_Underwater"
   ],
   "reclaim_types": [
     "Unit",
