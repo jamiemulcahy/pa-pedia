@@ -87,6 +87,7 @@
                 "maxRange": 80,
                 "splashDamage": 6,
                 "splashRadius": 80,
+                "fullDamageRadius": 80,
                 "burnDps": 6,
                 "targetLayers": [
                   "Air"
@@ -104,6 +105,7 @@
                   "safeName": "triggered_3",
                   "name": "l_air_bomb_ammo",
                   "damage": 6,
+                  "fullDamageRadius": 80,
                   "splashDamage": 6,
                   "splashRadius": 80
                 }
@@ -118,12 +120,14 @@
                 "dps": 0,
                 "projectilesPerFire": 1,
                 "splashRadius": 70,
+                "fullDamageRadius": 70,
                 "deathExplosion": true,
                 "ammoDetails": {
                   "resourceName": "/pa/units/air/l_air_bomb/triggered/l_air_bomb_air_death.json",
                   "safeName": "l_air_bomb_air_death",
                   "name": "l_air_bomb_air_death",
                   "damage": 35,
+                  "fullDamageRadius": 70,
                   "splashRadius": 70
                 }
               }
@@ -333,7 +337,7 @@
         "accessible": true,
         "specs": {
           "combat": {
-            "health": 185
+            "health": 200
           },
           "economy": {
             "buildCost": 200,
@@ -751,6 +755,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -779,6 +784,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -1049,7 +1055,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -1378,6 +1385,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -1406,6 +1414,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -1676,7 +1685,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -1824,6 +1834,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -1852,6 +1863,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -2122,7 +2134,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -2665,7 +2678,7 @@
         "accessible": true,
         "specs": {
           "combat": {
-            "health": 65
+            "health": 100
           },
           "economy": {
             "buildCost": 150,
@@ -2887,7 +2900,7 @@
         "id": "l_fabrication_vehicle_combat",
         "resourceName": "/pa/units/land/l_fabrication_vehicle_combat/l_fabrication_vehicle_combat.json",
         "displayName": "Guardian",
-        "description": "Combat Builder - Builds mines, radar and teleporters. Detects mines. Repairs friendly units. Can't help build other structures.",
+        "description": "Combat Builder - Builds mines, radar and teleporters. Detects mines. Repairs friendly units. Can't help build other structures. Captures enemies and neutrals.",
         "image": "assets/pa/units/land/l_fabrication_vehicle_combat/l_fabrication_vehicle_combat_icon_buildbar.png",
         "tier": 1,
         "unitTypes": [
@@ -3762,6 +3775,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -3785,6 +3799,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -4055,7 +4070,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -4238,8 +4254,8 @@
           },
           "mobility": {},
           "recon": {
-            "visionRadius": 100,
-            "underwaterVisionRadius": 100
+            "visionRadius": 75,
+            "underwaterVisionRadius": 75
           },
           "storage": {},
           "special": {
@@ -5127,6 +5143,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -5155,6 +5172,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -5425,7 +5443,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -5541,7 +5560,7 @@
             "moveSpeed": 15,
             "turnSpeed": 720,
             "acceleration": 120,
-            "brake": 120
+            "brake": -1
           },
           "recon": {
             "visionRadius": 100,
@@ -5665,7 +5684,7 @@
             "moveSpeed": 15,
             "turnSpeed": 720,
             "acceleration": 50,
-            "brake": 50
+            "brake": -1
           },
           "recon": {
             "visionRadius": 105,
@@ -5876,6 +5895,7 @@
                 "maxRange": 40,
                 "splashDamage": 150,
                 "splashRadius": 15,
+                "fullDamageRadius": 15,
                 "burnDps": 6,
                 "selfDestruct": true,
                 "targetLayers": [
@@ -5897,6 +5917,7 @@
                   "safeName": "l_bot_bomb_ammo",
                   "name": "l_bot_bomb_ammo",
                   "damage": 450,
+                  "fullDamageRadius": 15,
                   "splashDamage": 150,
                   "splashRadius": 15,
                   "muzzleVelocity": 80,
@@ -6038,6 +6059,7 @@
                 "maxRange": 40,
                 "splashDamage": 150,
                 "splashRadius": 15,
+                "fullDamageRadius": 15,
                 "burnDps": 6,
                 "selfDestruct": true,
                 "targetLayers": [
@@ -6059,6 +6081,7 @@
                   "safeName": "l_bot_bomb_ammo",
                   "name": "l_bot_bomb_ammo",
                   "damage": 450,
+                  "fullDamageRadius": 15,
                   "splashDamage": 150,
                   "splashRadius": 15,
                   "muzzleVelocity": 80,
@@ -6120,6 +6143,7 @@
                 "maxRange": 40,
                 "splashDamage": 150,
                 "splashRadius": 15,
+                "fullDamageRadius": 15,
                 "burnDps": 6,
                 "selfDestruct": true,
                 "targetLayers": [
@@ -6141,6 +6165,7 @@
                   "safeName": "l_minion_ammo",
                   "name": "l_minion_ammo",
                   "damage": 450,
+                  "fullDamageRadius": 15,
                   "splashDamage": 150,
                   "splashRadius": 15,
                   "muzzleVelocity": 80,
@@ -6371,6 +6396,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -6399,6 +6425,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -6669,7 +6696,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -7045,6 +7073,7 @@
         "Mobile",
         "Offense",
         "Land",
+        "Amphibious",
         "NoBuild",
         "Custom1",
         "Economy"
@@ -7073,6 +7102,7 @@
           "Mobile",
           "Offense",
           "Land",
+          "Amphibious",
           "NoBuild",
           "Custom1",
           "Economy"
@@ -7343,7 +7373,8 @@
             "l_orbital_launcher",
             "l_bot_factory",
             "l_teleporter",
-            "l_ion_defense"
+            "l_ion_defense",
+            "l_mex_adv"
           ]
         },
         "buildableTypes": "CmdBuild \u0026 Custom1"
@@ -8592,6 +8623,7 @@
         "Tank",
         "Mobile",
         "Offense",
+        "Sub",
         "Land",
         "Basic",
         "CannonBuildable",
@@ -8621,6 +8653,7 @@
           "Tank",
           "Mobile",
           "Offense",
+          "Sub",
           "Land",
           "Basic",
           "CannonBuildable",
@@ -9444,7 +9477,7 @@
         "accessible": true,
         "specs": {
           "combat": {
-            "health": 500
+            "health": 535
           },
           "economy": {
             "buildCost": 2250,
@@ -9681,7 +9714,7 @@
         "accessible": true,
         "specs": {
           "combat": {
-            "health": 160
+            "health": 165
           },
           "economy": {
             "buildCost": 2400,
@@ -9951,7 +9984,7 @@
         "accessible": true,
         "specs": {
           "combat": {
-            "health": 150
+            "health": 200
           },
           "economy": {
             "buildCost": 2000,
@@ -10155,6 +10188,7 @@
         "MetalProduction",
         "FabAdvBuild",
         "Economy",
+        "CmdBuild",
         "Custom1"
       ],
       "source": "pa",
@@ -10181,6 +10215,7 @@
           "MetalProduction",
           "FabAdvBuild",
           "Economy",
+          "CmdBuild",
           "Custom1"
         ],
         "accessible": true,
@@ -10189,20 +10224,20 @@
             "health": 3000
           },
           "economy": {
-            "buildCost": 1800,
+            "buildCost": 1600,
             "production": {
-              "metal": 18
+              "metal": 14
             },
             "consumption": {},
             "storage": {},
             "toolConsumption": {},
             "weaponConsumption": {},
-            "metalRate": 18
+            "metalRate": 14
           },
           "mobility": {},
           "recon": {
-            "visionRadius": 100,
-            "underwaterVisionRadius": 100
+            "visionRadius": 75,
+            "underwaterVisionRadius": 75
           },
           "storage": {},
           "special": {
@@ -10218,7 +10253,14 @@
             "l_fabrication_vehicle_adv",
             "l_fabrication_aircraft_adv",
             "l_fabrication_ship_adv",
-            "l_bot_support_commander"
+            "l_bot_support_commander",
+            "l_cataphract",
+            "l_quad",
+            "l_cyclops",
+            "l_base",
+            "l_overwatch",
+            "l_tank",
+            "l_raptor"
           ]
         }
       }
@@ -15128,7 +15170,7 @@
             "moveSpeed": 12,
             "turnSpeed": 720,
             "acceleration": 120,
-            "brake": 120
+            "brake": -1
           },
           "recon": {
             "visionRadius": 100,
@@ -15562,7 +15604,7 @@
         "id": "l_bot_support_commander",
         "resourceName": "/pa/units/land/l_bot_support_commander/l_bot_support_commander.json",
         "displayName": "Praetorian",
-        "description": "Auxiliary Commander - Can build advanced structures. Heavily armored. High damage. Attacks any targets except orbital.",
+        "description": "Auxiliary Commander - Can build advanced structures. Heavily armored. High damage. Attacks any targets except orbital. Captures enemies and neutrals.",
         "image": "assets/pa/units/land/l_bot_support_commander/l_bot_support_commander_icon_buildbar.png",
         "tier": 2,
         "unitTypes": [
@@ -16022,7 +16064,7 @@
         "id": "l_fabrication_sub_combat_adv",
         "resourceName": "/pa/units/sea/l_fabrication_sub_combat_adv/l_fabrication_sub_combat_adv.json",
         "displayName": "Remora",
-        "description": "Combat Builder - Builds mines, shields and turrets. Detects mines. Repairs friendly units. Can't help build other structures.",
+        "description": "Combat Builder - Builds mines, shields and turrets. Detects mines. Repairs friendly units. Can't help build other structures. Captures enemies and neutrals.",
         "image": "assets/pa/units/sea/l_fabrication_sub_combat_adv/l_fabrication_sub_combat_adv_icon_buildbar.png",
         "tier": 2,
         "unitTypes": [
@@ -16865,6 +16907,7 @@
                 "projectilesPerFire": 1,
                 "splashDamage": 250,
                 "splashRadius": 15,
+                "fullDamageRadius": 15,
                 "selfDestruct": true,
                 "ammoSource": "time",
                 "ammoDemand": 1,
@@ -16885,6 +16928,7 @@
                   "safeName": "bomb_ammo",
                   "name": "bomb_ammo",
                   "damage": 500,
+                  "fullDamageRadius": 15,
                   "splashDamage": 250,
                   "splashRadius": 15
                 }
