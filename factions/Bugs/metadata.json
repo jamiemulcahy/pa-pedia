@@ -1,11 +1,11 @@
 {
   "identifier": "bugs",
   "displayName": "Bugs",
-  "version": "1.40",
+  "version": "1.41",
   "author": "Ferretmaster, BillTheBlueBot, Anonemous2, Taiga, Quitch, Quildtide",
   "description": "Adds a biological bugs faction",
-  "dateCreated": "2026-09-11",
-  "build": "124667",
+  "dateCreated": "2026-12-19",
+  "build": "124755",
   "type": "mod",
   "mods": [
     "github.com/Ferret-Master/Bug-Faction/tree/main",

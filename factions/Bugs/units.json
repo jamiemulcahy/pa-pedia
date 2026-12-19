@@ -21,7 +21,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_radar/bug_orbital_radar_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -101,7 +101,7 @@
         },
         {
           "path": "pa/units/structure/bug_turret_acid/bug_turret_acid_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -379,7 +379,7 @@
         },
         {
           "path": "pa/units/orbital/bug_lander/bug_lander_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -456,7 +456,7 @@
         },
         {
           "path": "pa/units/structure/basic_air_hive/basic_air_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -568,7 +568,7 @@
         },
         {
           "path": "pa/units/structure/basic_hive/basic_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -637,8 +637,8 @@
           "builds": [
             "bug_grunt",
             "bug_grunt_big",
-            "bug_needler",
             "bug_needler_fast",
+            "bug_needler",
             "bug_gren",
             "bug_aa",
             "bug_bot_fab"
@@ -677,7 +677,7 @@
         },
         {
           "path": "pa/units/land/bug_belcher/bug_belcher_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -804,7 +804,7 @@
         },
         {
           "path": "pa/units/land/bug_gren/bug_gren_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -925,7 +925,7 @@
         },
         {
           "path": "pa/units/land/bug_boomer/bug_boomer_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1051,7 +1051,7 @@
         },
         {
           "path": "pa/units/land/bug_boomer/bug_boomer_r_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1215,7 +1215,7 @@
         },
         {
           "path": "pa/units/structure/bug_mine/bug_mine_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1381,7 +1381,7 @@
         },
         {
           "path": "pa/units/commanders/bug_commander/bug_commander_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1698,7 +1698,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_boomer_mine_unlock/bug_boomer_mine_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1768,7 +1768,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_boomer_mine_unlock/research_boomer_mine_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1869,7 +1869,7 @@
         },
         {
           "path": "pa/units/structure/bug_basic_energy/bug_basic_energy_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -1952,7 +1952,7 @@
         },
         {
           "path": "pa/units/land/bug_bot_fab/bug_bot_fab_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2076,7 +2076,7 @@
         },
         {
           "path": "pa/units/sea/bug_ship_fab/bug_ship_fab_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2204,7 +2204,7 @@
         },
         {
           "path": "pa/units/air/bug_fighter/bug_fighter_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2328,7 +2328,7 @@
         },
         {
           "path": "pa/units/structure/bug_aa_small/bug_aa_small_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2443,7 +2443,7 @@
         },
         {
           "path": "pa/units/structure/bug_basic_extractor/bug_basic_extractor_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2526,7 +2526,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_fabricator/bug_orbital_fabricator_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2713,7 +2713,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_orbital_fighter_vision_unlock/bug_orbital_fighter_vision_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2781,7 +2781,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_orbital_fighter_vision_unlock/research_bug_orbital_fighter_vision_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2872,7 +2872,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_mine/bug_orbital_mine_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -2975,7 +2975,7 @@
         },
         {
           "path": "pa/units/structure/bug_arty_small/bug_arty_small_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3107,7 +3107,7 @@
         },
         {
           "path": "pa/units/structure/bug_radar/bug_radar_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3221,7 +3221,7 @@
         },
         {
           "path": "pa/units/structure/bug_combined_storage/bug_combined_storage_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3305,7 +3305,7 @@
         },
         {
           "path": "pa/units/structure/bug_teleporter/bug_teleporter_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3390,7 +3390,7 @@
         },
         {
           "path": "pa/units/structure/bug_basic_torp/bug_basic_torp_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3515,7 +3515,7 @@
         },
         {
           "path": "pa/units/structure/bug_anti_orbital/bug_anti_orbital_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3857,7 +3857,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_combat_fab_cheap_unlock/research_combat_fab_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -3958,7 +3958,7 @@
         },
         {
           "path": "pa/units/air/bug_transport/bug_transport_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4034,7 +4034,7 @@
         },
         {
           "path": "pa/units/air/bug_air_fab/bug_air_fab_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4159,7 +4159,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_needler_fast_unlock/bug_needler_fast_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4229,7 +4229,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_needler_fast_unlock/research_needler_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4331,7 +4331,7 @@
         },
         {
           "path": "pa/units/air/bug_air_scout/bug_air_scout_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4408,7 +4408,7 @@
         },
         {
           "path": "pa/units/land/bug_combat_fab/bug_combat_fab_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4503,7 +4503,7 @@
         },
         {
           "path": "pa/units/land/bug_combat_fab/bug_combat_fab_cheap_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4599,7 +4599,7 @@
         },
         {
           "path": "pa/units/land/bug_grunt/bug_grunt_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4710,7 +4710,7 @@
         },
         {
           "path": "pa/units/air/bug_harpy/bug_harpy_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4824,7 +4824,7 @@
         },
         {
           "path": "pa/units/structure/bug_jig/bug_jig_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -4924,7 +4924,7 @@
         },
         {
           "path": "pa/units/structure/bug_air_drone_launcher/bug_air_drone/bug_air_drone_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5072,7 +5072,7 @@
         },
         {
           "path": "pa/units/air/bug_bomber/bug_bomber_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5220,7 +5220,7 @@
         },
         {
           "path": "pa/units/structure/basic_naval_hive/basic_naval_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5323,7 +5323,7 @@
         },
         {
           "path": "pa/units/structure/bug_turret_needle/bug_turret_needle_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5450,7 +5450,7 @@
         },
         {
           "path": "pa/units/land/bug_needler/bug_needler_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5559,7 +5559,6 @@
         "Tank",
         "Mobile",
         "Offense",
-        "Artillery",
         "Land",
         "Basic",
         "FactoryBuild",
@@ -5574,7 +5573,7 @@
         },
         {
           "path": "pa/units/land/bug_needler/bug_needler_fast_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5588,7 +5587,6 @@
           "Tank",
           "Mobile",
           "Offense",
-          "Artillery",
           "Land",
           "Basic",
           "FactoryBuild",
@@ -5698,7 +5696,7 @@
         },
         {
           "path": "pa/units/structure/bug_missile_defence_basic/bug_missile_defence_basic_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -5967,7 +5965,7 @@
         },
         {
           "path": "pa/units/land/bug_ripper/bug_ripper_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6075,7 +6073,7 @@
         },
         {
           "path": "pa/units/land/bug_runner/bug_runner_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6149,7 +6147,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_fighter/bug_orbital_fighter_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6259,7 +6257,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_fighter/bug_orbital_fighter_vision_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6370,7 +6368,7 @@
         },
         {
           "path": "pa/units/structure/bug_turret_small/bug_turret_small_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6497,7 +6495,7 @@
         },
         {
           "path": "pa/units/structure/bug_orbital_launcher/bug_orbital_launcher_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6566,8 +6564,8 @@
         "buildRelationships": {
           "builds": [
             "bug_lander",
-            "bug_orbital_fighter_vision",
             "bug_orbital_fighter",
+            "bug_orbital_fighter_vision",
             "bug_orbital_radar",
             "bug_orbital_fabricator",
             "bug_orbital_chomper",
@@ -6608,7 +6606,7 @@
         },
         {
           "path": "pa/units/land/bug_ripper_stealth/bug_ripper_stealth_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6818,7 +6816,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_ripper_stealth_unlock/research_ripper_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6924,7 +6922,7 @@
         },
         {
           "path": "pa/units/structure/bug_swarm_hive/bug_swarm_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -6993,8 +6991,8 @@
           "builds": [
             "bug_land_drone",
             "bug_ripper",
-            "bug_boomer",
             "bug_boomer_r",
+            "bug_boomer",
             "bug_ripper_stealth",
             "bug_runner",
             "bug_belcher",
@@ -7036,7 +7034,7 @@
         },
         {
           "path": "pa/units/structure/bug_wall/bug_wall_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -7154,7 +7152,7 @@
         },
         {
           "path": "pa/units/land/bug_grunt_big/bug_grunt_big_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -7263,7 +7261,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_grunt_big_unlock/bug_grunt_big_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -7334,7 +7332,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_grunt_big_unlock/research_grunt_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -7437,7 +7435,7 @@
         },
         {
           "path": "pa/units/land/bug_aa/bug_aa_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -8356,7 +8354,7 @@
         },
         {
           "path": "pa/units/structure/advanced_air_hive/advanced_air_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -8458,7 +8456,7 @@
         },
         {
           "path": "pa/units/structure/bug_advanced_energy/bug_advanced_energy_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -8534,7 +8532,7 @@
         },
         {
           "path": "pa/units/air/bug_air_fab_adv/bug_air_fab_adv_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -8683,7 +8681,7 @@
         },
         {
           "path": "pa/units/land/bug_bot_fab_advanced/bug_bot_fab_advanced_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -8830,7 +8828,7 @@
         },
         {
           "path": "pa/units/sea/bug_ship_fab_adv/bug_ship_fab_adv_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -8980,7 +8978,7 @@
         },
         {
           "path": "pa/units/structure/advanced_hive/advanced_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9048,8 +9046,8 @@
           "builds": [
             "bug_grunt",
             "bug_grunt_big",
-            "bug_needler",
             "bug_needler_fast",
+            "bug_needler",
             "bug_gren",
             "bug_aa",
             "bug_bot_fab",
@@ -9094,7 +9092,7 @@
         },
         {
           "path": "pa/units/structure/advanced_naval_hive/advanced_naval_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9186,7 +9184,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_advanced_orbital_radar_unlock/bug_advanced_orbital_radar_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9253,7 +9251,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_advanced_orbital_radar_unlock/research_bug_advanced_orbital_radar_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9348,7 +9346,7 @@
         },
         {
           "path": "pa/units/orbital/bug_advanced_orbital_radar/bug_advanced_orbital_radar_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9433,7 +9431,7 @@
         },
         {
           "path": "pa/units/land/bug_boomer_big/bug_boomer_big_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9555,7 +9553,7 @@
         },
         {
           "path": "pa/units/air/bug_basilisk/bug_basilisk_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9678,7 +9676,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_battleship/bug_orbital_battleship_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9812,7 +9810,7 @@
         },
         {
           "path": "pa/units/structure/bug_mine_big/bug_mine_big_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -9929,7 +9927,7 @@
         },
         {
           "path": "pa/units/structure/bug_advanced_extractor/bug_advanced_extractor_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10005,7 +10003,7 @@
         },
         {
           "path": "pa/units/structure/bug_radar_advanced/bug_radar_advanced_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10117,7 +10115,7 @@
         },
         {
           "path": "pa/units/structure/bug_advanced_torp/bug_advanced_torp_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10233,7 +10231,7 @@
         },
         {
           "path": "pa/units/structure/bug_anchor/bug_anchor_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10378,7 +10376,7 @@
         },
         {
           "path": "pa/units/structure/bug_anti_nuke/bug_anti_nuke_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10529,7 +10527,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_chomper_unlock/bug_chomper_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10596,7 +10594,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_chomper_unlock/research_bug_chomper_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10688,7 +10686,7 @@
         },
         {
           "path": "pa/units/structure/bug_aa_large/bug_aa_large_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10800,7 +10798,7 @@
         },
         {
           "path": "pa/units/structure/bug_arty_large/bug_arty_large_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -10943,7 +10941,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_laser/bug_orbital_laser_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11073,7 +11071,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_orbital_battleship_unlock/bug_orbital_battleship_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11140,7 +11138,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_orbital_battleship_unlock/research_bug_orbital_battleship_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11230,7 +11228,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_orbital_laser_unlock/bug_orbital_laser_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11297,7 +11295,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_orbital_laser_unlock/research_bug_orbital_laser_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11390,7 +11388,7 @@
         },
         {
           "path": "pa/units/air/bug_fighter_adv/bug_fighter_adv_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11513,7 +11511,7 @@
         },
         {
           "path": "pa/units/land/bug_sniper/bug_sniper_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11666,7 +11664,7 @@
         },
         {
           "path": "pa/units/structure/bug_catalyst/bug_catalyst_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11739,7 +11737,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_chomper/bug_orbital_chomper_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11858,7 +11856,7 @@
         },
         {
           "path": "pa/units/land/bug_crusher/bug_crusher_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -11976,7 +11974,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_crusher_unlock/bug_crusher_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12045,7 +12043,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_crusher_unlock/research_crusher_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12141,7 +12139,7 @@
         },
         {
           "path": "pa/units/structure/bug_gas_hive/bug_gas_hive_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12205,8 +12203,8 @@
         "buildRelationships": {
           "builds": [
             "bug_lander",
-            "bug_orbital_fighter_vision",
             "bug_orbital_fighter",
+            "bug_orbital_fighter_vision",
             "bug_orbital_radar",
             "bug_orbital_fabricator",
             "bug_orbital_chomper",
@@ -12241,7 +12239,7 @@
         },
         {
           "path": "pa/units/structure/bug_halley/bug_halley_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12315,7 +12313,7 @@
         },
         {
           "path": "pa/units/land/bug_hydra/bug_hydra_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12440,7 +12438,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_hydra_unlock/bug_hydra_unlock_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12510,7 +12508,7 @@
         },
         {
           "path": "pa/units/research/unlocks/bug_hydra_unlock/research_hydra_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12607,7 +12605,7 @@
         },
         {
           "path": "pa/units/orbital/bug_orbital_fabricator/bug_orbital_fabricator_landed_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12757,7 +12755,7 @@
         },
         {
           "path": "pa/units/structure/bug_turret_large/bug_turret_large_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -12883,7 +12881,7 @@
         },
         {
           "path": "pa/units/structure/bug_air_drone_launcher/bug_air_drone_launcher_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13012,7 +13010,7 @@
         },
         {
           "path": "pa/units/land/bug_manticore/bug_manticore_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13135,7 +13133,7 @@
         },
         {
           "path": "pa/units/structure/control_node/control_node_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13284,7 +13282,7 @@
         },
         {
           "path": "pa/units/land/bug_scorcher/bug_scorcher_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13410,7 +13408,7 @@
         },
         {
           "path": "pa/units/structure/bug_nuke/bug_nuke_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13436,6 +13434,8 @@
         "specs": {
           "combat": {
             "health": 1500,
+            "dps": 1,
+            "salvoDamage": 1,
             "weapons": [
               {
                 "resourceName": "/pa/units/structure/bug_nuke/bug_nuke_weapon.json",
@@ -13443,8 +13443,8 @@
                 "name": "bug_nuke_weapon",
                 "count": 1,
                 "rateOfFire": 1,
-                "damage": 0,
-                "dps": 0,
+                "damage": 1,
+                "dps": 1,
                 "projectilesPerFire": 1,
                 "muzzleVelocity": 40,
                 "maxRange": 5000,
@@ -13470,6 +13470,7 @@
                   "resourceName": "/pa/units/structure/bug_nuke/ammo/bug_nuke_ammo.json",
                   "safeName": "bug_nuke_ammo",
                   "name": "bug_nuke_ammo",
+                  "damage": 1,
                   "fullDamageRadius": 125,
                   "splashRadius": 160,
                   "muzzleVelocity": 40,
@@ -13484,6 +13485,7 @@
                     "resourceName": "/pa/units/structure/bug_nuke/ammo/bug_nuke_ammo.json",
                     "safeName": "bug_nuke_ammo",
                     "name": "bug_nuke_ammo",
+                    "damage": 1,
                     "fullDamageRadius": 125,
                     "splashRadius": 160,
                     "muzzleVelocity": 40,
@@ -13567,7 +13569,7 @@
         },
         {
           "path": "pa/units/structure/bug_stealth_turret/bug_stealth_turret_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13688,7 +13690,7 @@
         },
         {
           "path": "pa/units/air/bug_bomber_adv/bug_bomber_adv_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13829,7 +13831,7 @@
         },
         {
           "path": "pa/units/land/bug_aa_big/bug_aa_big_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -13940,7 +13942,7 @@
         },
         {
           "path": "pa/units/structure/bug_rag/bug_rag_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -14059,7 +14061,7 @@
         },
         {
           "path": "pa/units/land/bug_matriarch/bug_matriarch_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -14242,7 +14244,7 @@
         },
         {
           "path": "pa/units/land/bug_titan/bug_titan_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -14370,7 +14372,7 @@
         },
         {
           "path": "pa/units/land/bug_laser_spider/bug_laser_spider_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
@@ -14490,7 +14492,7 @@
         },
         {
           "path": "pa/units/air/bug_air_titan/bug_air_titan_icon_buildbar.png",
-          "source": "com.pa.ferretmaster.bugs"
+          "source": "com.pa.ferretmaster.bugs-client"
         }
       ],
       "unit": {
