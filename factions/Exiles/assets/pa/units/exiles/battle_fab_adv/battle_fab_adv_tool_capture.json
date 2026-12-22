@@ -1,19 +1,16 @@
 {
-    "tool_type": "TOOL_CaptureArm",
-    "capture_type": "Proximity",
-    "capture_target_type": "NeutralOrHostile",
-    "capture_rate": 15,
+    "base_spec": "/pa/units/exiles_base/base_capture_arm.json",
+    "continuous_rate": 250,
     "capture_lock_time": 0,
-    "capture_radius": 0,
-    "auto_capture": false,
-    "capture_demand":
-    {
-        "energy": 0,
+    "auto_capture": true,
+    "continuous_demand": {
+        "energy": 5000,
         "metal": 0
     },
-    "max_range": 20,
-    "target_layers": [
-        "WL_LandHorizontal",
-        "WL_WaterSurface"
-    ]
+    "disable_weapons_while_capturing": true,
+    "max_range": 100,
+    "yaw_rate": 180,
+    "pitch_rate": 180,
+    "yaw_range": 180,
+    "pitch_range": 90
 }
