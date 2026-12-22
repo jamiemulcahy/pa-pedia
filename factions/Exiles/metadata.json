@@ -1,11 +1,11 @@
 {
   "identifier": "exiles",
   "displayName": "Exiles",
-  "version": "0.8.5.4",
+  "version": "0.8.6",
   "author": "NikolaMX, BOIYOUSAYWHAT",
   "description": "Adds a high-tech Energy-based Faction. Development Ongoing",
-  "dateCreated": "2026-11-18",
-  "build": "124730",
+  "dateCreated": "2026-12-21",
+  "build": "124757",
   "type": "mod",
   "mods": [
     "github.com/NikolaMX/Exiles-Faction",

@@ -3913,7 +3913,7 @@
         "id": "battle_fab",
         "resourceName": "/pa/units/exiles/battle_fab/battle_fab.json",
         "displayName": "Hover Fabricator",
-        "description": " Can hover over water and lava. Can build basic structures. Can not assist or repair.",
+        "description": " Can hover over water and lava. Can build basic structures. Can not assist or repair. Can capture enemy units.",
         "image": "assets/pa/units/exiles/battle_fab/battle_fab_icon_buildbar.png",
         "tier": 1,
         "unitTypes": [
@@ -9005,15 +9005,15 @@
             "health": 2000
           },
           "economy": {
-            "buildCost": 1600,
+            "buildCost": 1300,
             "production": {
-              "metal": 14
+              "metal": 10
             },
             "consumption": {},
             "storage": {},
             "toolConsumption": {},
             "weaponConsumption": {},
-            "metalRate": 14
+            "metalRate": 10
           },
           "mobility": {},
           "recon": {
