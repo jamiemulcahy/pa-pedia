@@ -4,8 +4,8 @@
   "version": "0.16.2",
   "author": "Anonemous2, billthebluebot, Taiga, Quitch, Quildtide, Ferretmaster, Tatarstan, DrWondertainment",
   "description": "Expansion mod adding new units to MLA, Legion, and Bugs factions",
-  "dateCreated": "2026-12-15",
-  "build": "124731",
+  "dateCreated": "2026-12-22",
+  "build": "124755",
   "type": "mod",
   "mods": [
     "github.com/Anonemous2/pa.mla.unit.addon/tree/master",
