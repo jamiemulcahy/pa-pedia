@@ -3,7 +3,7 @@ module github.com/jamiemulcahy/pa-pedia
 go 1.26.0
 
 require (
-	github.com/creativeprojects/go-selfupdate v1.7.1
+	github.com/creativeprojects/go-selfupdate v1.7.2
 	github.com/invopop/jsonschema v0.14.0
 	github.com/spf13/cobra v1.10.2
 )
